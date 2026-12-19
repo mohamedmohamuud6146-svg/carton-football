@@ -1,0 +1,10 @@
+{
+  "module": "audio",
+  "commentatorStyle": "ENERGETIC_KHALEEJI_AR",
+  "speechLang": "ar-SA",
+  "speechRate": 1.16,
+  "speechPitch": 1.08,
+  "goalPitchBoost": 1.24,
+  "minGapMs": 1450,
+  "enableContinuousPlayByPlay": true
+}

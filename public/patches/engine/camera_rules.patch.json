@@ -1,0 +1,7 @@
+{
+  "module": "engine",
+  "introDurationSec": 4.6,
+  "cornerCameraPullback": 1.08,
+  "celebrationDurationSec": 3.0,
+  "showPlayerNameTags": true
+}

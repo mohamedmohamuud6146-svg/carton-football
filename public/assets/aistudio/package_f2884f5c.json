@@ -1,0 +1,68 @@
+{
+  "name": "cartoon-football",
+  "version": "0.2.0",
+  "description": "CARTOON FOOTBALL - 3D Cartoon Football Game (Babylon.js + Rapier3D + React + Electron + Capacitor)",
+  "main": "electron/main.cjs",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "electron:dev": "concurrently \"vite\" \"wait-on http://localhost:5173 && electron .\"",
+    "electron:build": "npm run build && electron-builder --win",
+    "electron:pack": "npm run build && electron-builder --win --dir",
+    "cap:sync": "npm run build && npx cap sync",
+    "studio:server": "node server/liveopsServer.mjs",
+    "studio:app": "electron electron/studioMain.cjs"
+  },
+  "dependencies": {
+    "@babylonjs/core": "^7.46.0",
+    "@capacitor/core": "^7.0.0",
+    "@dimforge/rapier3d-compat": "^0.14.0",
+    "lucide-react": "^0.468.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "the-answer": "^1.0.0",
+    "ws": "^8.23.3"
+  },
+  "devDependencies": {
+    "@capacitor/android": "^7.0.0",
+    "@capacitor/cli": "^7.0.0",
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@types/ws": "^8.18.2",
+    "@vitejs/plugin-react": "^4.3.4",
+    "concurrently": "^9.1.2",
+    "electron": "^33.4.11",
+    "electron-builder": "^25.1.8",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.6",
+    "vitest": "^3.0.0",
+    "wait-on": "^8.0.1"
+  },
+  "build": {
+    "appId": "com.cartoonfootball.game",
+    "productName": "Cartoon Football",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "dist/**/*",
+      "electron/**/*"
+    ],
+    "win": {
+      "signAndEditExecutable": false,
+      "target": [
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "artifactName": "CartoonFootball-${version}-win-x64-portable.exe"
+    }
+  }
+}

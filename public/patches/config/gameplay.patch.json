@@ -1,0 +1,9 @@
+{
+  "module": "config",
+  "passSpeedMultiplier": 1.18,
+  "longPassSpeedMultiplier": 1.22,
+  "shotPowerMultiplier": 1.14,
+  "longRangeShotBonus": 1.16,
+  "firstTouchCushion": 0.82,
+  "sprintRunAssist": true
+}

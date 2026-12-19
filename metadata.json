@@ -1,0 +1,6 @@
+{
+  "name": "Pro Pitch 3D Football",
+  "description": "Realistic 3D football game with enlarged stadiums, articulated athletes, power-charged shooting, directional passing with active receiver runs, throw-ins, tactical squad management, and pack store.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

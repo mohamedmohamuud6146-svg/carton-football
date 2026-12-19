@@ -1,0 +1,15 @@
+{
+  "module": "types",
+  "schemaVersion": 2,
+  "requiredModules": [
+    "audio",
+    "config",
+    "data",
+    "engine",
+    "gameplay",
+    "physics",
+    "services",
+    "types",
+    "ui"
+  ]
+}

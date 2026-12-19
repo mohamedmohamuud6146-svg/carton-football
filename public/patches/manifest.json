@@ -1,0 +1,19 @@
+{
+  "id": "propitch_v2_pro_patch",
+  "name": "Pro Pitch 3D — Gameplay & Tactics Patch v2.0",
+  "nameAr": "باتش اللعب والتكتيكات والأساطير v2.0",
+  "version": "2.0.0",
+  "compatibleEngine": "propitch-3d-threejs",
+  "description": "Modular patch package matching the CARTOON FOOTBALL / Pro Pitch patches directory layout.",
+  "modules": {
+    "audio": "audio/commentary.patch.json",
+    "config": "config/gameplay.patch.json",
+    "data": "data/coaches.patch.json",
+    "engine": "engine/camera_rules.patch.json",
+    "gameplay": "gameplay/ai_tactics.patch.json",
+    "physics": "physics/ball_goal.patch.json",
+    "services": "services/runtime.patch.json",
+    "types": "types/patch.schema.json",
+    "ui": "ui/hud_theme.patch.json"
+  }
+}

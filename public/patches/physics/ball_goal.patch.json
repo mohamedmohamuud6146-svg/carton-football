@@ -1,0 +1,13 @@
+{
+  "module": "physics",
+  "ballRadius": 0.18,
+  "goalWidth5v5": 8.4,
+  "goalHeight5v5": 3.25,
+  "goalDepth5v5": 3.0,
+  "goalWidth11v11": 10.6,
+  "goalHeight11v11": 3.45,
+  "goalDepth11v11": 3.6,
+  "airDragQuadratic": 0.011,
+  "magnusSideStrength": 0.16,
+  "magnusTopspinStrength": 1.22
+}

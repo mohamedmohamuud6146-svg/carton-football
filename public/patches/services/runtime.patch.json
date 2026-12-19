@@ -1,0 +1,6 @@
+{
+  "module": "services",
+  "autoLoadOnBoot": true,
+  "allowLocalOverride": true,
+  "cachePolicy": "no-store"
+}

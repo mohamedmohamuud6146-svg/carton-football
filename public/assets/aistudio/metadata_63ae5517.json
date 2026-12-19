@@ -1,0 +1,6 @@
+{
+  "name": "نجوم الكرتون — قائمة لعبة كرة القدم",
+  "description": "قائمة تفاعلية عربية بأسلوب كرتوني للعبة كرة قدم مع اختيار الفرق والملاعب والمتجر وطور ركلات ترجيح قابل للعب.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

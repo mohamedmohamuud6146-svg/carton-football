@@ -1,0 +1,6 @@
+{
+  "module": "data",
+  "defaultCoachId": "coach_counter",
+  "legendPackBoostedOdds": 28,
+  "enableNewLegends": true
+}

@@ -1,0 +1,153 @@
+PHASE 03: Player Characters and Rigs (GAMEPLAY-0201 to GAMEPLAY-0300)
+================================================================================
+
+FACETS_10 Decomposition Pattern Applied
+
+Each system (100 total) implements all 10 FACETS for comprehensive coverage:
+1. Initialization & Validation (التهيئة والتحقق)
+2. Core Calculation (الحساب الأساسي)
+3. Contextual Decision (القرار السياقي)
+4. Teammate Interaction (التفاعل مع الزملاء)
+5. Opponent Interaction (التفاعل مع الخصوم)
+6. Attribute Scaling (تأثير الخصائص)
+7. State Transitions (الانتقالات والحالات)
+8. Boundary & Edge Guard (الحالات الحدية)
+9. Audio/Visual Feedback (التغذية الراجعة)
+10. Verification & Telemetry (التحقق والقياس)
+
+GROUP 1: Character Proportions (GAMEPLAY-0201 to GAMEPLAY-0210)
+----------------------------------------------------------------
+0201: Height Scale and Build Ratio — Core proportions defining player height
+0202: Shoulder Width to Height Ratio — Body frame width determination
+0203: Leg Length Proportion — Stance and stride length calculation
+0204: Torso Length Ratio — Balance and shooting mechanics influence
+0205: Limb Segment Ratios — Arm/leg length distribution
+0206: Joint Position Mapping — Knee, elbow, ankle placement
+0207: Center of Mass Calculation — Balance and physics center point
+0208: Proportions Validation Schema — Bounds checking for valid builds
+0209: Build Type Classification — Lean, Athletic, Stocky categories
+0210: Proportion Inheritance Rules — Copy/override between players
+
+GROUP 2: Head and Face Systems (GAMEPLAY-0211 to GAMEPLAY-0220)
+----------------------------------------------------------------
+0211: Head Mesh Topology — Base geometry for facial features
+0212: Face Shape Morphs — Jaw, cheek, forehead sculpting controls
+0213: Eye Socket Positioning — Eye placement and gaze direction
+0214: Brow and Eyelid Geometry — Expression foundation shapes
+0215: Nose Morph Targets — Various nose shapes and sizes
+0216: Mouth and Lip Topology — Smile, frown, speaking shapes
+0217: Ear Attachment Points — Headset and hair compatibility
+0218: Facial Feature Symmetry — Left/right matching validation
+0219: Face Texture Mapping — Skin tone, freckles, scars
+0220: Facial Animation Rig — Blendshape driver system
+
+GROUP 3: Hair Systems (GAMEPLAY-0221 to GAMEPLAY-0230)
+----------------------------------------------------------------
+0221: Hair Strand Base Mesh — Root geometry for all hair types
+0222: Hair Length and Thickness — Physical properties control
+0223: Hair Parting Styles — Middle, side, and custom part positions
+0224: Hair Curl and Wave Parameters — Curl pattern generation
+0225: Hair Layering System — Ponytail, braid, loose hair stacking
+0226: Hair Collision Solver — Head and clothing interaction
+0227: Hair Physics Simulation — Wind and movement response
+0228: Hair Styling Rig — Curl, straighten, lift controls
+0229: Hair Color Gradient — Root to tip color variation
+0230: Hair Asset Validation — Mesh integrity and texture checks
+
+GROUP 4: Body and Skin Materials (GAMEPLAY-0231 to GAMEPLAY-0240)
+----------------------------------------------------------------
+0231: Skin Tone Shader Parameters — Base color and melanin controls
+0232: Subsurface Scattering Setup — Light penetration simulation
+0233: Muscle Definition Maps — Visible muscle anatomy
+0234: Fat Distribution Layers — Body composition modeling
+0235: Skin Age and Weathering — Wrinkles, moles, scars
+0236: Body Hair Properties — Beard, chest, arm hair system
+0237: Tattoo and Mark Projection — Decal placement system
+0238: Clothing Fit Solver — Body interaction physics
+0239: Body Material Library — Shader variants and properties
+0240: Skin Material Validation — PBR compliance and UV checks
+
+GROUP 5: Kit (Uniform) Systems (GAMEPLAY-0241 to GAMEPLAY-0250)
+----------------------------------------------------------------
+0241: Kit Template Mesh — Base body geometry for uniform
+0242: Number and Name Personalization — Player-specific markings
+0243: Jersey Fabric Shader — Cotton, polyester, mesh materials
+0244: Shorts and Socks System — Lower body kit components
+0245: Footwear Design Space — Boot, cleat, style variations
+0246: Kit Color Customization — Team and player color schemes
+0247: Kit Seam and Panel System — Stitching and design details
+0248: Kit Physics Cloth — Jacket, sock movement simulation
+0249: Kit Rendering Layers — Shadow, reflection, wear effects
+0250: Kit Asset Validation — LOD chain and material integrity
+
+GROUP 6: Skeleton and Rig Systems (GAMEPLAY-0251 to GAMEPLAY-0260)
+----------------------------------------------------------------
+0251: Bipedal Skeleton Base — 54-bone standard humanoid rig
+0252: Forward Kinematics Chain — Bone parent-child relationships
+0253: Inverse Kinematics Solvers — Foot placement and balancing
+0254: Rig Weight Maps — Vertex influence distribution
+0255: IK Target Controllers — Hand, foot, head positioning
+0256: Blendshape Driver Links — Facial animation connections
+0257: Rig Constraint System — Limit, spring, and hinge limits
+0258: Root Motion Controller — Character movement driving
+0259: Rig Validation Checks — Bone counts, joint limits
+0260: Rig Export Profiles — FBX, glTF, platform variants
+
+GROUP 7: Animation Retargeting Systems (GAMEPLAY-0261 to GAMEPLAY-0270)
+----------------------------------------------------------------
+0261: Motion Capture Space Mapping — Source to target character scale
+0262: Hip Height Compensation — Leg length adjustment
+0263: Arm Length Retargeting — Shoulder width normalization
+0264: Foot Plant Correction — Ground alignment for varying proportions
+0265: Animation Layer Blending — Walk, run, idle transitions
+0266: Blendspace Navigation — Directional movement mapping
+0267: IK Override System — Animation-time retargeting control
+0268: Retargeting Error Metrics — Foot slide, hip pop detection
+0269: Animation Compression — Keyframe reduction preservation
+0270: Retargeting Validation — Pose preservation verification
+
+GROUP 8: Player Identity Systems (GAMEPLAY-0271 to GAMEPLAY-0280)
+----------------------------------------------------------------
+0271: Player Appearance DNA — Genetic traits inheritance
+0272: Face Generation Algorithm — Procedural face creation
+0273: Hair Style Randomizer — Unique haircut generation
+0274: Body Type Distribution — Natural build type frequencies
+0275: Skill-Based Appearance Mapping — Attributes to physique
+0276: Career Age Accumulation — Aging over match progression
+0277: Injury Mark System — Scar and injury appearance
+0278: Team Identity Cohesion — Consistent look across squad
+0279: Identity Uniqueness Check — No duplicates in database
+0280: Identity Validation Pipeline — Complete player profile check
+
+GROUP 9: Character LOD Systems (GAMEPLAY-0281 to GAMEPLAY-0290)
+----------------------------------------------------------------
+0281: LOD Distance Thresholds — When to switch detail levels
+0282: Mesh Reduction Algorithm — Vertex count optimization
+0283: Texture Atlas LOD — Lower res skin mapping
+0284: Skeleton LOD — Bone count reduction
+0285: Animation Cache LOD — Reduced keyframe storage
+0286: Culling Distance Calculation — Frustum and occlusion
+0287: LOD Transition Smoothing — Fade and crossfade
+0288: Performance Budgeting — Memory and draw call limits
+0289: LOD Validation Tests — Visual quality checks
+0290: Adaptive LOD Tuning — Dynamic quality adjustment
+
+GROUP 10: Character Asset Validation (GAMEPLAY-0291 to GAMEPLAY-0300)
+----------------------------------------------------------------
+0291: Asset File Integrity — Missing files detection
+0292: Mesh Topology Validation — Non-manifold, holes check
+0293: Skeleton Binding Quality — Weight sum = 1.0 verification
+0294: Texture Resolution Check — Power of 2 dimensions
+0295: Animation Clip Validation — Keyframe count, curve sanity
+0296: Rig Compatibility Testing — Forward kinematics intact
+0297: Shader Parameter Validation — Range and type checking
+0298: Import Pipeline Health — Error and warning aggregation
+0299: Asset Version Control — Diff and update detection
+0300: Pre-flight Validation Checklist — All tests pass before use
+
+STATUS: BACKLOG
+- All 100 systems defined with complete FACETS_10 decomposition
+- Ready for implementation in Phase 03
+- Tests will verify all 10 FACETS for each system
+- Total test coverage: 100 systems × 10 facets = 1000 individual tests
+- Plus 3 kernel lifecycle tests for 1003 total tests
